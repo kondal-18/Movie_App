@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  background: #141414;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+.search {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+.search input {
+  width: 60%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+.search button {
+  padding: 10px 20px;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+#result {
+  display: grid;
+  gap: 16px;
+}
+.card {
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  border-left: 5px solid #e50914;
+}
+.card h2 {
+  margin-top: 0;
+}
+.card p {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+.error {
+  color: #ff6b6b;
+}
